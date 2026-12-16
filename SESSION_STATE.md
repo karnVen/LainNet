@@ -4,7 +4,7 @@
 > **Domain**: `03-Cybersecurity/LainNet`  
 > **Repository**: [karnVen/LainNet](https://github.com/karnVen/LainNet)  
 > **Companion Agent**: AI-bou (Antigravity)  
-> **Last Updated**: December 15, 2026
+> **Last Updated**: December 16, 2026
 
 ---
 
@@ -16,6 +16,8 @@
 - [x] **EP 3:** [[03 - what is TCPIP and OSI -- FREE CCNA -- EP 3|what is TCP/IP and OSI? // FREE CCNA // EP 3]] *(Includes ARPANET 1977 map, Blackboard comparison & Boson FAQ)*
 - [x] **EP 4:** [[04 - REAL LIFE example (TCPIP and OSI layers) -- FREE CCNA -- EP 4|REAL LIFE example!! (TCP/IP and OSI layers) // FREE CCNA // EP 4]] *(Includes Live Event Filter, L4/L3 Blackboard Encapsulation, Johnny's live PDU Inspector & Boson FAQ)*
 - [x] **EP 5:** [[05 - How the OSI model works on YouTube -- FREE CCNA -- EP 5|how the OSI model works on YouTube (Application and Transport Layers) // FREE CCNA // EP 5]] *(Includes Layers 7–5, TCP vs UDP/QUIC, IANA/RFC 6335 Ports, Boson ExSim Q215 & Q36, and OCG Vol 2 Ch 1)*
+- [x] **EP 6:** [[06 - DO NOT design your network like this -- FREE CCNA -- EP 6|DO NOT design your network like this!! // FREE CCNA // EP 6]] *(Includes 2-Tier Collapsed Core vs. 3-Tier Hierarchical vs. Spine-Leaf, Multilayer L3 Switches, Boson Distribution Layer breakdown, and STP Loop mechanics)*
+- [x] **EP 7:** [[07 - Data Center NETWORKS -- FREE CCNA -- EP 7|Data Center NETWORKS (what do they look like??) // FREE CCNA // EP 7]] *(Includes On-Prem vs. Cloud, North-South vs. East-West, ToR/EoR, Cisco Nexus/NX-OS, vPC, Spine-Leaf, Cisco ACI/APIC, and Boson ExSim Q190)*
 
 ---
 
@@ -33,6 +35,9 @@
 | Live PDU Inspector | `attachments/ep04-pt-pdu-johnny-out-layers.png` | Live Packet Tracer PDU window proving Johnny to Router Gateway MAC hop | ✅ Linked in EP 4 |
 | Boson Q215 (TCP vs UDP) | `attachments/ep05-boson-q215-tcp-vs-udp.jpg` | Boson ExSim-Max Q215: TCP, UDP, and TCP & UDP protocol classification + OCG/IETF refs | ✅ Linked in EP 5 |
 | Boson Q36 (TFTP Port) | `attachments/ep05-boson-q36-tftp-port.jpg` | Boson ExSim-Max Q36: TFTP port identification (UDP 69) | ✅ Linked in EP 5 |
+| 2-Tier Blackboard | `attachments/ep06-nc-blackboard-2tier-architecture.jpg` | NetworkChuck EP 6 blackboard: 2-Tier Collapsed Core (Access L2 + Distribution L3 Multilayer Switch) | ✅ Linked in EP 6 |
+| Boson Distribution Layer | `attachments/ep06-boson-courseware-distribution-layer.jpg` | Boson CCNA Courseware excerpt: Distribution Layer roles & Enterprise Topology TOC | ✅ Linked in EP 6 |
+| Boson Q190 (Cisco ACI) | `attachments/ep07-boson-q190-cisco-aci-spine-leaf.jpg` | Boson ExSim-Max Q190: Cisco ACI Spine-and-Leaf physical connection rules | ✅ Linked in EP 7 |
 
 ---
 
@@ -40,17 +45,17 @@
 
 When starting the next session, jump directly to:
 
-### 1️⃣ **Episode 6: Enterprise Network Design (DO NOT design your network like this!)**
+### 1️⃣ **Episode 8: WAN....it's not the internet!! (sometimes)**
 - **Core Topics:**
-  - Core, Distribution, and Access layers (3-Tier Hierarchical Model).
-  - Spine-and-Leaf architecture overview.
-  - Redundancy, switching loops, and Spanning Tree Protocol (STP).
+  - Why a Wide Area Network (WAN) is not the same as the public Internet.
+  - Connecting headquarters, branch offices, and data centers across cities/countries.
+  - Leased lines, legacy Frame Relay/ATM, modern MPLS, and Internet-based VPNs.
 
 ---
 
 ## 🧠 Socratic Checkpoint Drills for the User
-Ready to drill when you are (from EP 5):
-1. *You're watching a live stream on YouTube and a router along the path drops 2 packets. Why would TCP cause a worse viewing experience here than UDP/QUIC?*
-2. *In the Boson question, why is `DNS` placed in **both** TCP and UDP instead of just UDP?*
-3. *Your browser opens 5 tabs to the same website (`https://example.com`). Every tab connects to Destination IP `93.184.216.34` and Destination Port `443`. How does your OS know which tab gets which webpage?*
-4. *Why is TFTP (`UDP 69`) great for pulling a Cisco IOS image inside a local server room, but terrible for transferring sensitive files across the public internet?*
+Ready to drill when you are (from EP 7):
+1. *In a Spine-and-Leaf data center with 4 Spine switches and 16 Leaf switches, how many physical cables must plug into **each** Spine switch, and should any Spine switch connect directly to another Spine switch?*
+2. *Why did traditional **3-Tier** data center networks waste up to half of their expensive redundant link bandwidth, and how do **vPC** or **Layer 3 Spine-Leaf** fix this?*
+3. *On the Boson Q190 exam question, why is **"An APIC must connect to at least one spine node"** incorrect?*
+4. *Why can a perimeter firewall alone never stop an attacker who has already popped one web server inside a modern cloud data center?*

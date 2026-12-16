@@ -39,7 +39,9 @@ graph TD
 | **what is TCP/IP and OSI? // FREE CCNA // EP 3** | [[03 - what is TCPIP and OSI -- FREE CCNA -- EP 3\|EP 3 Notes]] | ARPANET Map, OSI vs TCP/IP Blackboard | Defense-in-depth, Layered attack taxonomy, Boson FAQ | ✅ Mastered |
 | **REAL LIFE example!! (TCP/IP and OSI layers) // FREE CCNA // EP 4** | [[04 - REAL LIFE example (TCPIP and OSI layers) -- FREE CCNA -- EP 4\|EP 4 Notes]] | Live Encapsulation Packet Flow | Packet sniffing (Wireshark), Header manipulation, Boson FAQ | ✅ Mastered |
 | **How the OSI model works on YouTube // FREE CCNA // EP 5** | [[05 - How the OSI model works on YouTube -- FREE CCNA -- EP 5\|EP 5 Notes]] | Boson ExSim Q215 & Q36, IANA Port Registry | DoS/DDoS (SYN flood, UDP reflection), QUIC blind spots | ✅ Mastered |
-| **DO NOT design your network like this!! // FREE CCNA // EP 6** | *Upcoming* | 3-Tier Enterprise Lab | Perimeter defense, DMZ architecture | ⏳ Next Up |
+| **DO NOT design your network like this!! // FREE CCNA // EP 6** | [[06 - DO NOT design your network like this -- FREE CCNA -- EP 6\|EP 6 Notes]] | 2-Tier Blackboard, Boson Courseware Distribution Layer | Flat lateral movement, STP Root hijacking, Distribution ACLs | ✅ Mastered |
+| **Data Center NETWORKS (what do they look like??) // FREE CCNA // EP 7** | [[07 - Data Center NETWORKS -- FREE CCNA -- EP 7\|EP 7 Notes]] | Boson ExSim Q190 (Cisco ACI Spine-Leaf) | East-West lateral movement, APIC crown jewel, Hypervisor vSwitch | ✅ Mastered |
+| **WAN....it's not the internet!! (sometimes) // FREE CCNA // EP 8** | *Upcoming* | Enterprise WAN / MPLS | WAN sniffing, MPLS vs. VPN encryption gaps, edge demarcation | ⏳ Next Up |
 
 ---
 

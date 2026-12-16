@@ -7,7 +7,7 @@
 [![Platform](https://img.shields.io/badge/Simulation-Cisco%20Packet%20Tracer%20v8+-005073.svg?style=for-the-badge&logo=cisco)](https://www.netacad.com)
 [![Methodology](https://img.shields.io/badge/System-The%20Alvar%20Method-8A2BE2.svg?style=for-the-badge)](https://github.com/karnVen/LainNet)
 [![Obsidian Ready](https://img.shields.io/badge/Vault-Obsidian%20Second%20Brain-7C3AED.svg?style=for-the-badge&logo=obsidian)](https://obsidian.md)
-[![Status](https://img.shields.io/badge/Sprint-Episodes%200--5%20Locked--In-success.svg?style=for-the-badge)](#-where-we-are-right-now-active-sprint)
+[![Status](https://img.shields.io/badge/Sprint-Episodes%200--7%20Locked--In-success.svg?style=for-the-badge)](#-where-we-are-right-now-active-sprint)
 
 ---
 
@@ -42,7 +42,7 @@ graph TD
 
 ## 📍 Where We Are Right Now (Active Sprint)
 
-> **Last Push Status:** December 15, 2026 | **Episodes Mastered:** 6 / 24  
+> **Last Push Status:** December 16, 2026 | **Episodes Mastered:** 8 / 24  
 > **Course Track:** [NetworkChuck Free CCNA (200-301) Course](https://youtube.com/playlist?list=PLIhvC56v63IJVXv0GJcl9vO5Z6znCVb1P)  
 > **Companion Agent:** AI-bou (Antigravity)
 
@@ -54,7 +54,9 @@ graph TD
 | **03** | [[03 - what is TCPIP and OSI -- FREE CCNA -- EP 3\|what is TCP/IP and OSI? // FREE CCNA // EP 3]] | `attachments/arpanet-logical-map-1977.png`<br/>`attachments/networkchuck-osi-vs-tcpip-blackboard.png` | 1969 ARPANET history, OSI 7-Layer vs TCP/IP 5-Layer, Official Boson Practice FAQ | ✅ **Mastered** |
 | **04** | [[04 - REAL LIFE example (TCPIP and OSI layers) -- FREE CCNA -- EP 4\|REAL LIFE example!! (TCP/IP and OSI layers) // FREE CCNA // EP 4]] | `attachments/ep04-pt-event-list-filter.png`<br/>`attachments/ep04-nc-blackboard-l4-tcp-segment.png`<br/>`attachments/ep04-nc-blackboard-l3-ip-packet.png`<br/>`attachments/ep04-pt-pdu-johnny-out-layers.png` | Live Packet Tracer Simulation, Web traffic filtering (ARP/DNS/TCP/HTTPS), Live PDU inspection (Johnny -> Gateway MAC), Boson Practice FAQ | ✅ **Mastered** |
 | **05** | [[05 - How the OSI model works on YouTube -- FREE CCNA -- EP 5\|How the OSI model works on YouTube // FREE CCNA // EP 5]] | `attachments/ep05-boson-q215-tcp-vs-udp.jpg`<br/>`attachments/ep05-boson-q36-tftp-port.jpg` | Layers 7–5 on YouTube, TCP vs UDP/QUIC, IANA/RFC 6335 Ports, Boson ExSim Q215 & Q36, OCG Vol 2 Ch 1 | ✅ **Mastered** |
-| **06** | [[06 - DO NOT design your network like this -- FREE CCNA -- EP 6\|DO NOT design your network like this!! // FREE CCNA // EP 6]] | 3-Tier Enterprise Lab | Core, Distribution, Access layers, Redundant loops & Spanning Tree | ⏳ **UP NEXT** |
+| **06** | [[06 - DO NOT design your network like this -- FREE CCNA -- EP 6\|DO NOT design your network like this!! // FREE CCNA // EP 6]] | `attachments/ep06-nc-blackboard-2tier-architecture.jpg`<br/>`attachments/ep06-boson-courseware-distribution-layer.jpg` | 2-Tier (Collapsed Core) vs. 3-Tier vs. Spine-Leaf, Multilayer L3 Switch, Distribution ACLs & STP Loops | ✅ **Mastered** |
+| **07** | [[07 - Data Center NETWORKS -- FREE CCNA -- EP 7\|Data Center NETWORKS (what do they look like??) // FREE CCNA // EP 7]] | `attachments/ep07-boson-q190-cisco-aci-spine-leaf.jpg` | Spine-and-Leaf fabric, East-West vs. North-South, ToR, Cisco Nexus (NX-OS), vPC, Cisco ACI/APIC & Boson Q190 | ✅ **Mastered** |
+| **08** | [[08 - WAN it's not the internet -- FREE CCNA -- EP 8\|WAN....it's not the internet!! (sometimes) // FREE CCNA // EP 8]] | Enterprise WAN Topologies | Leased lines, MPLS, Frame Relay/ATM legacy vs. modern SD-WAN & VPNs | ⏳ **UP NEXT** |
 
 ---
 
