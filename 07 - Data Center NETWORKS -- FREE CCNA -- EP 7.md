@@ -123,20 +123,26 @@ graph TD
 
 ### 5. Software-Defined Networking (SDN): Cisco ACI & APIC
 - **Cisco ACI (Application Centric Infrastructure):** Cisco's turnkey SDN fabric built on Nexus 9000 Spine-and-Leaf hardware.
-- **APIC (Application Policy Infrastructure Controller):** The centralized "brain" (cluster of controllers) that manages the entire ACI fabric.
-  - Engineers define **application policies** in one GUI/API (e.g., *"Allow Web Tier on TCP 443; allow Web → DB on TCP 5432; block everything else"*), and the APIC pushes those policies automatically across every Leaf and Spine.
-  - **Crucial Physical Rule:** APICs are servers/appliances, so **APICs connect to Leaf nodes—NOT Spine nodes!**
+- **APIC (Application Policy Infrastructure Controller):** The centralized "brain" (typically deployed as a **cluster of 3 controllers** for redundancy) that manages the entire ACI fabric.
+  - *In Simple Words:* Instead of logging into 100 switches one by one, you tell the APIC cluster what your apps need, and it programs every switch automatically.
+  - **EPGs (Endpoint Groups):** Groups of servers or endpoints (like all Web Servers or all Database Servers) that share the same security/network policy.
+  - **Control Plane vs. Data Plane:** APICs are **not** directly involved in forwarding user traffic—if an APIC fails, the Spine and Leaf switches keep forwarding traffic normally!
+  - **Crucial Physical Rule:** APICs and EPGs connect to **Leaf nodes**—**NOT Spine nodes!**
+- **Fabric Scalability Rule (Exam Favorite):**
+  - Because every Spine must connect to every Leaf, **fabric scalability is limited by the number of ports on the Spine switches** (not the Leaf switches).
+  - Each Spine only needs **a single cable** to each Leaf (no parallel redundant cables between the same Spine–Leaf pair, because multiple Spines already provide path redundancy).
 
 ---
 
-## 5. Official Video Practice Question: Boson ExSim-Max (EP 7)
+## 5. Official Video Practice Questions: Boson ExSim-Max (EP 7)
 
 At `15:24` in Episode 7, NetworkChuck tests Spine-and-Leaf / Cisco ACI fundamentals using **Boson ExSim-Max for Cisco 200-301 CCNA**:
+
+### Question 1 (Boson Q190 of 306): Cisco ACI Physical Connection Rules
 
 ![[ep07-boson-q190-cisco-aci-spine-leaf.jpg]]
 *Figure 1: Boson ExSim-Max Question 190 — Physical connection rules in a Cisco ACI Spine-and-Leaf fabric.*
 
-### Question (Boson Q190 of 306)
 > **Which of the following statements are true regarding physical connections in the Cisco ACI architecture? (Select 2 choices.)**
 > - A. Spine nodes must be fully meshed. ❌
 > - **B. Each spine node must connect to every leaf node.** ✅
@@ -149,6 +155,32 @@ At `15:24` in Episode 7, NetworkChuck tests Spine-and-Leaf / Cisco ACI fundament
 **Why Each Distractor Is Wrong (Exam Traps):**
 - **Trap A & D ("Fully meshed"):** Spine switches **never** interconnect with each other (`A` is false), and Leaf switches **never** interconnect with each other (`D` is false). The mesh exists *between* the two layers (every Leaf ↔ every Spine), not *within* the same layer.
 - **Trap C ("APIC connects to spine"):** **APIC controllers connect to Leaf nodes**, never Spine nodes. Only Leaf switches connect to Spines!
+
+---
+
+### Question 2 (Boson Q48 of 306): What Cannot Connect to Leaf Nodes?
+
+![[ep07-boson-q48-cisco-aci-leaf-connections.jpg]]
+*Figure 2: Boson ExSim-Max Question 48 — Identifying which device cannot connect to a Leaf node in Cisco ACI.*
+
+> **Which of the following devices cannot be connected to leaf nodes in the Cisco ACI architecture? (Select the best answer.)**
+> - A. APICs
+> - B. application servers
+> - C. EPGs
+> - D. spine nodes
+> - **E. leaf nodes** ✅
+
+**Correct Answer:** **E. leaf nodes**
+
+**Why Everything Else CAN Connect to a Leaf Node:**
+- **A. APICs:** Deployed typically as a 3-controller cluster, APICs connect to one or more **leaf nodes** (not spines).
+- **B. Application servers & C. EPGs:** Application servers and other **Endpoint Groups (EPGs)** plug directly into **leaf nodes** (the Top-of-Rack access layer).
+- **D. Spine nodes:** Every spine node connects to every leaf node to form the high-speed East-West fabric.
+- **E. Leaf nodes (Cannot connect):** **Leaf nodes NEVER connect to other leaf nodes** (just as spine nodes never connect to other spine nodes).
+
+**Official References Cited by Boson:**
+- *CCNA 200-301 Official Cert Guide, Volume 2, Chapter 16: Introduction to Controller-Based Networking, ACI Physical Design: Spine and Leaf*
+- *Cisco: Cisco Application Centric Infrastructure Fabric Overview*
 
 ---
 

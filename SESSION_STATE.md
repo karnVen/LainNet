@@ -4,7 +4,7 @@
 > **Domain**: `03-Cybersecurity/LainNet`  
 > **Repository**: [karnVen/LainNet](https://github.com/karnVen/LainNet)  
 > **Companion Agent**: AI-bou (Antigravity)  
-> **Last Updated**: December 16, 2026
+> **Last Updated**: December 22, 2026
 
 ---
 
@@ -17,7 +17,7 @@
 - [x] **EP 4:** [[04 - REAL LIFE example (TCPIP and OSI layers) -- FREE CCNA -- EP 4|REAL LIFE example!! (TCP/IP and OSI layers) // FREE CCNA // EP 4]] *(Includes Live Event Filter, L4/L3 Blackboard Encapsulation, Johnny's live PDU Inspector & Boson FAQ)*
 - [x] **EP 5:** [[05 - How the OSI model works on YouTube -- FREE CCNA -- EP 5|how the OSI model works on YouTube (Application and Transport Layers) // FREE CCNA // EP 5]] *(Includes Layers 7–5, TCP vs UDP/QUIC, IANA/RFC 6335 Ports, Boson ExSim Q215 & Q36, and OCG Vol 2 Ch 1)*
 - [x] **EP 6:** [[06 - DO NOT design your network like this -- FREE CCNA -- EP 6|DO NOT design your network like this!! // FREE CCNA // EP 6]] *(Includes 2-Tier Collapsed Core vs. 3-Tier Hierarchical vs. Spine-Leaf, Multilayer L3 Switches, Boson Distribution Layer breakdown, and STP Loop mechanics)*
-- [x] **EP 7:** [[07 - Data Center NETWORKS -- FREE CCNA -- EP 7|Data Center NETWORKS (what do they look like??) // FREE CCNA // EP 7]] *(Includes On-Prem vs. Cloud, North-South vs. East-West, ToR/EoR, Cisco Nexus/NX-OS, vPC, Spine-Leaf, Cisco ACI/APIC, and Boson ExSim Q190)*
+- [x] **EP 7:** [[07 - Data Center NETWORKS -- FREE CCNA -- EP 7|Data Center NETWORKS (what do they look like??) // FREE CCNA // EP 7]] *(Includes On-Prem vs. Cloud, North-South vs. East-West, ToR/EoR, Cisco Nexus/NX-OS, vPC, Spine-Leaf, Cisco ACI/APIC, EPGs, and Boson ExSim Q190 & Q48)*
 
 ---
 
@@ -38,6 +38,7 @@
 | 2-Tier Blackboard | `attachments/ep06-nc-blackboard-2tier-architecture.jpg` | NetworkChuck EP 6 blackboard: 2-Tier Collapsed Core (Access L2 + Distribution L3 Multilayer Switch) | ✅ Linked in EP 6 |
 | Boson Distribution Layer | `attachments/ep06-boson-courseware-distribution-layer.jpg` | Boson CCNA Courseware excerpt: Distribution Layer roles & Enterprise Topology TOC | ✅ Linked in EP 6 |
 | Boson Q190 (Cisco ACI) | `attachments/ep07-boson-q190-cisco-aci-spine-leaf.jpg` | Boson ExSim-Max Q190: Cisco ACI Spine-and-Leaf physical connection rules | ✅ Linked in EP 7 |
+| Boson Q48 (ACI Leaf Nodes) | `attachments/ep07-boson-q48-cisco-aci-leaf-connections.jpg` | Boson ExSim-Max Q48: What cannot connect to Leaf nodes + EPGs, 3-APIC cluster & Spine port scaling | ✅ Linked in EP 7 |
 
 ---
 
